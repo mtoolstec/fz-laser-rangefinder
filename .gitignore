@@ -1,0 +1,22 @@
+# This repository publishes the application, not local hardware work or logs.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/firmware/
+!/tests/
+!/docs/
+
+.DS_Store
+**/.vscode/
+**/__pycache__/
+*.pyc
+**/dist/
+tests/build/
+
+# Keep only current public documentation.
+/docs/*
+!/docs/architecture.md
+!/docs/images/
+/docs/images/*
+!/docs/images/screen-*.png

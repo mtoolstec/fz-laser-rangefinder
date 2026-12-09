@@ -1,0 +1,15 @@
+App(
+    appid="flipper_lrf",
+    name="Laser Rangefinder",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="lrf_app",
+    requires=["gui", "notification", "expansion", "storage", "nfc"],
+    stack_size=4096,
+    fap_category="GPIO",
+    fap_version="1.0",
+    fap_icon="assets/laser_rangefinder_10px.png",
+    fap_author="MTCK",
+    fap_weburl="https://github.com/mtoolstec/fz-laser-rangefinder",
+    fap_description="Laser distance meter and optional inclinometer",
+    sources=["*.c"],
+)
