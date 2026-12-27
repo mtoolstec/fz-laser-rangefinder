@@ -1,6 +1,6 @@
 # FZLRF — Laser Rangefinder for Flipper Zero
 
-![3D render of a white Flipper Zero with the orange and white FZLRF module attached](docs/images/assembly.png)
+![3D render of a white Flipper Zero with the orange and white FZLRF module attached](https://cdn.jsdelivr.net/gh/mtoolstec/fz-laser-rangefinder@0fd4ab7/docs/images/assembly.png)
 
 **FZLRF 1.0** measures distance, estimates height and checks level with a Flipper Zero and an external laser module.
 
@@ -15,9 +15,9 @@ Actual device captures. Readings reflect the conditions at capture time.
     <th>Height: align baseline</th>
   </tr>
   <tr>
-    <td align="center"><img src="docs/images/screen-menu.png" alt="Main menu" width="160"></td>
-    <td align="center"><img src="docs/images/screen-single.png" alt="Single distance measurement" width="160"></td>
-    <td align="center"><img src="docs/images/screen-height-baseline.png" alt="Height baseline with Level OK guidance" width="160"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/mtoolstec/fz-laser-rangefinder@0fd4ab7/docs/images/screen-menu.png" alt="Main menu" width="160"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/mtoolstec/fz-laser-rangefinder@0fd4ab7/docs/images/screen-single.png" alt="Single distance measurement" width="160"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/mtoolstec/fz-laser-rangefinder@0fd4ab7/docs/images/screen-height-baseline.png" alt="Height baseline with Level OK guidance" width="160"></td>
   </tr>
   <tr>
     <th>Height: result</th>
@@ -25,9 +25,9 @@ Actual device captures. Readings reflect the conditions at capture time.
     <th>Level: edge</th>
   </tr>
   <tr>
-    <td align="center"><img src="docs/images/screen-height-result.png" alt="Height result with relative angle and slope distance" width="160"></td>
-    <td align="center"><img src="docs/images/screen-level-flat.png" alt="Two-axis bubble level" width="160"></td>
-    <td align="center"><img src="docs/images/screen-level-edge.png" alt="Edge level rotated to portrait orientation" width="160"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/mtoolstec/fz-laser-rangefinder@0fd4ab7/docs/images/screen-height-result.png" alt="Height result with relative angle and slope distance" width="160"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/mtoolstec/fz-laser-rangefinder@0fd4ab7/docs/images/screen-level-flat.png" alt="Two-axis bubble level" width="160"></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/mtoolstec/fz-laser-rangefinder@0fd4ab7/docs/images/screen-level-edge.png" alt="Edge level rotated to portrait orientation" width="160"></td>
   </tr>
 </table>
 
