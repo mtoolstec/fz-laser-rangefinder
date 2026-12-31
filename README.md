@@ -4,6 +4,15 @@
 
 **FZLRF 1.0** measures distance, estimates height and checks level with a Flipper Zero and an external laser module.
 
+## 3D printable enclosure
+
+| Part | Preview | Download |
+| --- | --- | --- |
+| Upper cover | [View in 3D](enclosure/FZLRF-Upper.stl) | [Upper STL](https://raw.githubusercontent.com/mtoolstec/fz-laser-rangefinder/main/enclosure/FZLRF-Upper.stl) |
+| Lower cover | [View in 3D](enclosure/FZLRF-Lower.stl) | [Lower STL](https://raw.githubusercontent.com/mtoolstec/fz-laser-rangefinder/main/enclosure/FZLRF-Lower.stl) |
+
+Import each part separately in millimetres at 100% scale. The files retain their assembly coordinates. Orient each cover on the print bed before slicing.
+
 ## Screenshots
 
 Actual device captures. Readings reflect the conditions at capture time.
